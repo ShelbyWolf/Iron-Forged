@@ -3,7 +3,8 @@
 Open-source Papyrus scripts (`SIFB_*.psc`) and serialized plugin data (`CK_Values/`) for **Shelby's Iron-Forged Bodies** (Skyrim Special Edition / Anniversary Edition).
 
 > **Looking to play the mod?** Download the packaged release (`.esp` and compiled `.pex` scripts) from the official **Nexus Mods** page.
-
+https://www.nexusmods.com/skyrimspecialedition/mods/170614
+> 
 ## Requirements
 To compile the Papyrus source scripts or run the mod in-game, you will need:
 * **Skyrim Special Edition / Anniversary Edition** + **Creation Kit** (`PapyrusCompiler.exe` and `TESV_Papyrus_Flags.flg`)
