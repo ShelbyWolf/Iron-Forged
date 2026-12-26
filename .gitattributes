@@ -1,5 +1,5 @@
 *.psc linguist-language=Papyrus
 *.json linguist-language=json
+*.yaml linguist-language=YAML
 
-CK_Values/** linguist-vendored
 *.bat linguist-vendored
