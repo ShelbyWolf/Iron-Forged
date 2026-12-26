@@ -1,5 +1,7 @@
 Scriptname SIFB_CoreScript extends Quest  
 
+Int Property Test3 Auto
+
 ; Script References
 SIFB_CoreFunctions Property CoreFunctions Auto
 SIFB_CoreMorphs Property CoreMorphs Auto
