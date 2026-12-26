@@ -1,0 +1,23 @@
+FormKey: 01FDF8:SIFB.esp
+EditorID: SIFB_UninstallMessage
+Description:
+  TargetLanguage: English
+  Value: >-
+    This will remove all Iron Arm effects and settings. This cannot be undone.
+
+
+
+    Note: This step is required before fully removing the mod.
+Name:
+  TargetLanguage: English
+  Value: Uninstall Iron Arm?
+INAM: 0x00000000
+Flags:
+- MessageBox
+MenuButtons:
+- Text:
+    TargetLanguage: English
+    Value: Yes
+- Text:
+    TargetLanguage: English
+    Value: No

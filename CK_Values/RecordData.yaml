@@ -1,0 +1,18 @@
+SpriggitSource:
+  PackageName: Spriggit.Yaml.Skyrim
+  Version: 0.41
+ModKey: SIFB.esp
+GameRelease: SkyrimSE
+ModHeader:
+  Author: ShelbyWolf
+  Description: A role-playing fitness mod for Skyrim SE.
+  MasterReferences:
+  - Master: Skyrim.esm
+    FileSize: 0
+  - Master: SkyUI_SE.esp
+    FileSize: 0
+  - Master: MCMHelper.esp
+    FileSize: 0
+  - Master: DynamicBooks.esp
+    FileSize: 0
+  INTV: 1

@@ -1,0 +1,14 @@
+FormKey: 051CC9:SIFB.esp
+EditorID: SIFB_LItemPotions
+Flags:
+- CalculateFromAllLevelsLessThanOrEqualPlayer
+- CalculateForEachItemInCount
+Entries:
+- Data:
+    Level: 1
+    Reference: 051CC7:SIFB.esp
+    Count: 1
+- Data:
+    Level: 1
+    Reference: 051CC3:SIFB.esp
+    Count: 1

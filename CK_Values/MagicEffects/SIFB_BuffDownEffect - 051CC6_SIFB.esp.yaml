@@ -1,0 +1,27 @@
+FormKey: 051CC6:SIFB.esp
+EditorID: SIFB_BuffDownEffect
+VirtualMachineAdapter:
+  Scripts:
+  - Name: SIFB_BulkDownPotionScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CoreFunctions
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CoreMorphs
+      Object: 005900:SIFB.esp
+Name:
+  TargetLanguage: English
+  Value: Instant Lean
+Flags:
+- NoArea
+Archetype:
+  MutagenObjectType: MagicEffectArchetype
+  Type: Script
+CastType: FireAndForget
+DualCastScale: 1
+CastingSoundLevel: Normal
+Sounds: []
+Description:
+  TargetLanguage: English
+  Value: Channels the swift breath of Kyne, reducing the drinker's body weight and stature to their absolute minimum.

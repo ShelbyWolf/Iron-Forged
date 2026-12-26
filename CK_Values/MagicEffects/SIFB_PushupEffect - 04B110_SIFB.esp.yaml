@@ -1,0 +1,28 @@
+FormKey: 04B110:SIFB.esp
+EditorID: SIFB_PushupEffect
+VirtualMachineAdapter:
+  Scripts:
+  - Name: SIFB_PushUpPower
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: AnimLoader
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CoreScript
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: pushUp
+      Object: 04B114:SIFB.esp
+Name:
+  TargetLanguage: English
+  Value: Push Up
+Archetype:
+  MutagenObjectType: MagicEffectArchetype
+  Type: Script
+CastType: FireAndForget
+DualCastScale: 1
+CastingSoundLevel: Normal
+Sounds: []
+Description:
+  TargetLanguage: English
+  Value: ''

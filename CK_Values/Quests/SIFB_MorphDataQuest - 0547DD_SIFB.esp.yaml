@@ -1,0 +1,256 @@
+FormKey: 0547DD:SIFB.esp
+EditorID: SIFB_MorphDataQuest
+VirtualMachineAdapter:
+  Scripts:
+  - Name: SIFB_MorphDataScript
+    Properties:
+    - MutagenObjectType: ScriptFloatListProperty
+      Name: CBBEMuscleMaxLimits
+      Data:
+      - 0.5
+      - 0.2
+      - 1
+      - 0.5
+      - 0.5
+      - 0.1
+      - 1
+      - 1
+      - 1
+      - 0.5
+      - 0.25
+      - 0.6
+      - 1
+      - 1
+      - 0.2
+      - 1
+      - 1
+      - 1
+      - 1
+      - 1
+      - 1
+      - 1
+      - 1
+    - MutagenObjectType: ScriptFloatListProperty
+      Name: CBBEMuscleMinLimits
+      Data:
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+    - MutagenObjectType: ScriptStringListProperty
+      Name: CBBEMuscleNames
+      Data:
+      - 7BLeg_v2
+      - AppleCheeks
+      - back
+      - Belly
+      - BellyUnder_v2
+      - BigButt
+      - BigTorso
+      - Breasts
+      - CalfSize
+      - ChubbyArms
+      - ChubbyButt
+      - ChubbyLegs
+      - ForearmSize
+      - HipBone
+      - LegShapeClassic
+      - MuscleAbs
+      - MuscleArms
+      - MuscleBack_v2
+      - MuscleButt
+      - MuscleLegs
+      - MuscleMoreAbs_v2
+      - MuscleMoreArms_v2
+      - MuscleMoreLegs_v2
+      - MusclePecs
+    - MutagenObjectType: ScriptFloatListProperty
+      Name: HIMBOMuscleMaxLimits
+      Data:
+      - 0.8
+      - 0.8
+      - 1
+      - 1
+      - 1
+      - 0.05
+      - 0.15
+      - 0.1
+      - 0.5
+      - 0.15
+      - 0.2
+      - 0.05
+      - 0.5
+      - 1
+      - 1
+      - 0.3
+      - 0.5
+      - 0.05
+      - 1
+      - 0.2
+      - 0.7
+      - 1
+      - 1
+      - 0.25
+    - MutagenObjectType: ScriptFloatListProperty
+      Name: HIMBOMuscleMinLimits
+      Data:
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+    - MutagenObjectType: ScriptStringListProperty
+      Name: HIMBOMuscleNames
+      Data:
+      - ArmsBiceps
+      - ArmsBicepsBack
+      - ArmsClavicleCurve
+      - ArmsDeltsShape
+      - ArmsFore
+      - ButtBooty
+      - LegsCalfOut
+      - LegsCalfSideIn
+      - LegsCalfSize
+      - LegsFemurLower
+      - LegsFemurUpper
+      - LegsGlutes
+      - LegsSize
+      - LegsThigh
+      - Muscle
+      - PecsMass
+      - PecsSize
+      - SSBBW butt growth
+      - TorsoBackDefinition
+      - TorsoBackSerratusMid
+      - TorsoBackShape
+      - TorsoLower
+      - TorsoMass
+      - TorsoShoulderInc
+    - MutagenObjectType: ScriptFloatListProperty
+      Name: UBEMuscleMaxLimits
+      Data:
+      - 0.9
+      - 1
+      - 0.75
+      - 1
+      - 1
+      - 0.95
+      - 0.35
+      - 1
+      - 0.75
+      - 0.1
+      - 0.7
+      - 1
+      - 1
+      - 0.75
+      - 0.8
+      - 0.3
+      - 1
+      - 0.8
+      - 0.5
+      - 1
+      - 0.8
+      - 0.9
+      - 0.6
+      - 0.25
+      - 0.4
+      - 0.75
+      - 0.75
+    - MutagenObjectType: ScriptFloatListProperty
+      Name: UBEMuscleMinLimits
+      Data:
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+      - 0
+    - MutagenObjectType: ScriptStringListProperty
+      Name: UBEMuscleNames
+      Data:
+      - AponeurosisExternalOblique
+      - BellyVerticalCrease_Lower
+      - Biceps
+      - BiggerHands_CBBE-like
+      - BreastsBigger
+      - CentralAbs
+      - Deltoidmuscles
+      - ExternalObliqueStraighten
+      - FitnessDetails_2.0
+      - GluteusDefinition
+      - Hamstrings
+      - HigherAbs
+      - HigherAbs_crease
+      - HipsSideMuscles
+      - IllotibialTract
+      - LatsSize
+      - LessProminentAbs
+      - LowerAbs
+      - MusclyArms
+      - PectoralisMuscles
+      - RectusFemoris
+      - SpineMuscles
+      - Trapezius_lower
+      - Trapezius_upper
+      - Triceps
+      - VastusLateralis
+      - VastusMedialis
+  Versioning:
+  - Break0
+  ExtraBindDataVersion: 0
+  FileName: ''
+Name:
+  TargetLanguage: English
+  Value: SIFB_MorphDataQuest
+Priority: 50
+NextAliasID: 0

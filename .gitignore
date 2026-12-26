@@ -1,1 +1,12 @@
-compile_all.bat
+# Ignore personal local config (contributors copy batch.config.example.json instead)
+batch.config.json
+
+# Ignore compiled/test plugins and backup files
+*.esp
+*.esl
+*.esm
+*.bak
+*.pex
+
+# Ignore local helper text dumps
+properties_list.txt

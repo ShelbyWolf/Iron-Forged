@@ -1,0 +1,36 @@
+FormKey: 01ACF3:SIFB.esp
+EditorID: SIFB_StaminaMagicEffect
+VirtualMachineAdapter:
+  Scripts:
+  - Name: SIFB_StaminaEffect
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CoreFunctions
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CoreScript
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: mcmScript
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: StaminaBonusGlobal
+      Object: 01FDF7:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: StatsUpgrade
+      Object: 005900:SIFB.esp
+Name:
+  TargetLanguage: English
+  Value: Iron-Forged Endurance
+MenuDisplayObject: 0A0E7F:Skyrim.esm
+Flags:
+- NoDuration
+Archetype:
+  MutagenObjectType: MagicEffectArchetype
+  ActorValue: Stamina
+DualCastScale: 1
+CastingSoundLevel: Normal
+Sounds: []
+Description:
+  TargetLanguage: English
+  Value: Stamina is currently increased by <Global=StaminaBonusGlobal>% based on your conditioning and weight.

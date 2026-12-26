@@ -1,0 +1,307 @@
+FormKey: 005900:SIFB.esp
+EditorID: SIFB_CoreQuest
+VirtualMachineAdapter:
+  Scripts:
+  - Name: SIFB_AnimationLoader
+  - Name: SIFB_CoreFunctions
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CarrySpell
+      Object: 0341FB:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CoreMorphs
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CoreScript
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptStringListProperty
+      Name: FemaleStandingNotif
+      Data:
+      - $FemStandingNotif_0
+      - $FemStandingNotif_1
+      - $FemStandingNotif_2
+    - MutagenObjectType: ScriptStringListProperty
+      Name: FemaleWakeUpNotif
+      Data:
+      - $FemNotif_0
+      - $FemNotif_1
+      - $FemNotif_2
+    - MutagenObjectType: ScriptObjectProperty
+      Name: FoodScript
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptStringListProperty
+      Name: MaleStandingNotif
+      Data:
+      - $MaleStandingNotif_0
+      - $MaleStandingNotif_1
+      - $MaleStandingNotif_2
+    - MutagenObjectType: ScriptStringListProperty
+      Name: MaleWakeUpNotif
+      Data:
+      - $MaleNotif_0
+      - $MaleNotif_1
+      - $MaleNotif_2
+    - MutagenObjectType: ScriptObjectProperty
+      Name: mcmScript
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Player
+      Object: 000014:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: playerScript
+      Object: 005900:SIFB.esp
+      Alias: 0
+    - MutagenObjectType: ScriptObjectProperty
+      Name: PotionLeveled
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: pushUp
+      Object: 04B114:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: PushUpSpell
+      Object: 04B111:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: SIFB_Quest
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: StaminaSpell
+      Object: 01ACF4:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: StatsUpgrade
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: UpdateReset
+      Object: 051760:SIFB.esp
+  - Name: SIFB_CoreMorphs
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CoreFunctions
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CoreScript
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: MorphData
+      Object: 0547DD:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Player
+      Object: 000014:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: playerBase
+      Object: 000007:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: StatsUpgrade
+      Object: 005900:SIFB.esp
+  - Name: SIFB_CoreScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: AttackScript
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CoreFunctions
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CoreMorphs
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: FoodScript
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: JournalBook
+      Object: 010AF1:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: mcmScript
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptFloatProperty
+      Name: MuscleGainRate
+      Data: 0.02
+    - MutagenObjectType: ScriptFloatProperty
+      Name: MuscleLossRate
+      Data: 0.01
+    - MutagenObjectType: ScriptObjectProperty
+      Name: Player
+      Object: 000014:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: playerScript
+      Object: 005900:SIFB.esp
+      Alias: 0
+    - MutagenObjectType: ScriptObjectProperty
+      Name: SleepSystem
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: UninstallMessage
+      Object: 01FDF8:SIFB.esp
+  - Name: SIFB_FoodSystem
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CoreFunctions
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CoreMorphs
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CoreScript
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: IsFood
+      Object: 08CDEA:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: IsRawFood
+      Object: 0A0E56:Skyrim.esm
+  - Name: SIFB_MCMScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CarrySpell
+      Object: 0341FB:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CoreFunctions
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CoreMorphs
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CoreScript
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: StaminaSpell
+      Object: 01ACF4:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: StatsUpgrade
+      Object: 005900:SIFB.esp
+  - Name: SIFB_PlayerAttackScript
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CoreFunctions
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CoreScript
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: mcmScript
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptStringListProperty
+      Name: ValidEquippedWeapons
+      Data:
+      - 1
+      - 2
+      - 3
+      - 4
+      - 5
+      - 6
+  - Name: SIFB_PotionLeveled
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: AllPotions
+      Object: 0E3E99:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: ApothecaryPotionMagic75
+      Object: 09CD41:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CoreFunctions
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: SIFBPotions
+      Object: 051CC9:SIFB.esp
+  - Name: SIFB_SleepSystem
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CoreFunctions
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CoreMorphs
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CoreScript
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: IsBed
+      Object: 0E4AD6:Skyrim.esm
+    - MutagenObjectType: ScriptObjectProperty
+      Name: mcmScript
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: PlayerAlias
+      Object: 005900:SIFB.esp
+      Alias: 0
+  - Name: SIFB_StatsUpgrade
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CarryWeightBonusGlobal
+      Object: 0341F9:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CoreFunctions
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: mcmScript
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: StaminaBonusGlobal
+      Object: 01FDF7:SIFB.esp
+  FileName: ''
+  Aliases:
+  - Property:
+      Name: ''
+      Object: 005900:SIFB.esp
+      Alias: 0
+    Scripts:
+    - Name: SKI_PlayerLoadGameAlias
+    - Name: SIFB_PlayerAlias
+      Properties:
+      - MutagenObjectType: ScriptObjectProperty
+        Name: AnimLoader
+        Object: 005900:SIFB.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: AttackScript
+        Object: 005900:SIFB.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: CheatTS
+        Object: 054D43:SIFB.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: CoreFunctions
+        Object: 005900:SIFB.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: CoreMorphs
+        Object: 005900:SIFB.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: CoreScript
+        Object: 005900:SIFB.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: FoodScript
+        Object: 005900:SIFB.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: mcmScript
+        Object: 005900:SIFB.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: pushUp
+        Object: 04B114:SIFB.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: SleepSystem
+        Object: 005900:SIFB.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: StatsUpgrade
+        Object: 005900:SIFB.esp
+      - MutagenObjectType: ScriptObjectProperty
+        Name: TrainingNotes
+        Object: 010AF1:SIFB.esp
+Name:
+  TargetLanguage: English
+  Value: TIA_CoreQuest
+Flags:
+- StartGameEnabled
+- 0x10
+- RunOnce
+NextAliasID: 3
+Aliases:
+- Name: PlayerAlias
+  Flags: []
+  ForcedReference: 000014:Skyrim.esm
+  Items:
+  - Item:
+      Item: 010AF1:SIFB.esp
+      Count: 1
+    Data:
+      Owner:
+        MutagenObjectType: UntypedOwner
+        OwnerData: 000007:Skyrim.esm
+      ItemCondition: 1
+  VoiceTypes: Null

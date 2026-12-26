@@ -1,0 +1,19 @@
+FormKey: 051CC7:SIFB.esp
+EditorID: SIFB_BuffDownPotion
+Name:
+  TargetLanguage: English
+  Value: Draught of Kyne's Breeze
+Keywords:
+- 08CDEC:Skyrim.esm
+Model:
+  File: Clutter\Potions\PoisonFrenzy01.nif
+  Data: 0x020000000000000000000000
+PickUpSound: 03EDBD:Skyrim.esm
+PutDownSound: 03EDC0:Skyrim.esm
+EquipmentType: 035698:Skyrim.esm
+Weight: 0.25
+ConsumeSound: 106614:Skyrim.esm
+Effects:
+- BaseEffect: 051CC6:SIFB.esp
+  Data:
+    Duration: 1

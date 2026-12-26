@@ -1,0 +1,18 @@
+FormKey: 051760:SIFB.esp
+EditorID: SIFB_UpdatedReset
+Description:
+  TargetLanguage: English
+  Value: 'A new version (%.0f.%.0f.%.0f) of Iron-Forged Bodies was detected, Would you like to reset the mod stats and morphs  (HEAVILY RECOMMENDED) '
+Name:
+  TargetLanguage: English
+  Value: SIFB Updated!
+INAM: 0x00000000
+Flags:
+- MessageBox
+MenuButtons:
+- Text:
+    TargetLanguage: English
+    Value: Yes (Reset)
+- Text:
+    TargetLanguage: English
+    Value: No

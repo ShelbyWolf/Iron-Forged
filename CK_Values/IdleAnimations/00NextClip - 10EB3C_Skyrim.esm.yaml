@@ -1,0 +1,11 @@
+FormKey: 10EB3C:Skyrim.esm
+EditorID: 00NextClip
+Version2: 1
+Filename: Actors\Character\Behaviors\0_Master.hkx
+AnimationEvent: IdleKneeling
+RelatedIdles:
+- Null
+- Null
+Flags:
+- Parent
+AnimationGroupSection: 101

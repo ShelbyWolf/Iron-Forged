@@ -1,0 +1,36 @@
+FormKey: 0341FA:SIFB.esp
+EditorID: SIFB_CarryWeightMagicEffect
+VirtualMachineAdapter:
+  Scripts:
+  - Name: SIFB_CarryEffect
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CarryWeightBonusGlobal
+      Object: 0341F9:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CoreFunctions
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CoreScript
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: mcmScript
+      Object: 005900:SIFB.esp
+    - MutagenObjectType: ScriptObjectProperty
+      Name: StatsUpgrade
+      Object: 005900:SIFB.esp
+Name:
+  TargetLanguage: English
+  Value: Iron-Forged Carrying
+MenuDisplayObject: 0A0E7D:Skyrim.esm
+Flags:
+- NoDuration
+Archetype:
+  MutagenObjectType: MagicEffectArchetype
+  ActorValue: CarryWeight
+DualCastScale: 1
+CastingSoundLevel: Normal
+Sounds: []
+Description:
+  TargetLanguage: English
+  Value: Your carrying capacity is currently increased by <Global=CarryWeightBonusGlobal>% based on your physical conditioning and weight.

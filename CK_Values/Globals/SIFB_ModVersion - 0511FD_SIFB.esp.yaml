@@ -1,0 +1,9 @@
+MutagenObjectType: GlobalInt
+FormKey: 0511FD:SIFB.esp
+MajorRecordFlagsRaw: 64
+EditorID: SIFB_ModVersion
+SkyrimMajorRecordFlags:
+- 0x40
+MajorFlags:
+- Constant
+Data: 6001

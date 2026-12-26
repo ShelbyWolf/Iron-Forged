@@ -1,0 +1,16 @@
+FormKey: 04B111:SIFB.esp
+EditorID: SIFB_PushupSpell
+Name:
+  TargetLanguage: English
+  Value: Push Up
+MenuDisplayObject: 10EA49:Skyrim.esm
+EquipmentType: 025BEE:Skyrim.esm
+Description:
+  TargetLanguage: English
+  Value: Do pushup to gain TS
+Type: Power
+CastType: FireAndForget
+Effects:
+- BaseEffect: 04B110:SIFB.esp
+  Data:
+    Duration: 86313600

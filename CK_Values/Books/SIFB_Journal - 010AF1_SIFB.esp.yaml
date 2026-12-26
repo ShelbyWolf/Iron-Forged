@@ -1,0 +1,22 @@
+FormKey: 010AF1:SIFB.esp
+EditorID: SIFB_Journal
+VirtualMachineAdapter:
+  Scripts:
+  - Name: SIFB_DBJournal
+    Properties:
+    - MutagenObjectType: ScriptObjectProperty
+      Name: CoreScript
+      Object: 005900:SIFB.esp
+Name:
+  TargetLanguage: English
+  Value: The Iron Book
+BookText:
+  TargetLanguage: English
+  Value: ''
+Teaches:
+  MutagenObjectType: BookTeachesNothing
+  RawContent: 0
+InventoryArt: 0B7E3D:Skyrim.esm
+Description:
+  TargetLanguage: English
+  Value: ''
