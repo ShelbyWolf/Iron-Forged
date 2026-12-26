@@ -1,1 +1,24 @@
-If you copy any code you must use it under gpl-3.0, credit and link to this repo
+# Shelby's Iron-Forged Bodies (Source)
+
+Open-source Papyrus scripts (`SIFB_*.psc`) and serialized plugin data (`CK_Values/`) for **Shelby's Iron-Forged Bodies** (Skyrim Special Edition / Anniversary Edition).
+
+> **Looking to play the mod?** Download the packaged release (`.esp` and compiled `.pex` scripts) from the official **Nexus Mods** page.
+
+## Requirements
+To compile the Papyrus source scripts or run the mod in-game, you will need:
+* **Skyrim Special Edition / Anniversary Edition** + **Creation Kit** (`PapyrusCompiler.exe` and `TESV_Papyrus_Flags.flg`)
+* **SKSE64** script headers (`.psc`)
+* **Shelby Extender** (`DynamicBook.psc` script header — distributed separately under **GPL-3.0-or-later**)
+* **[Spriggit](https://github.com)** (`v0.41.0`) — only required if rebuilding `SIFB.esp` from `CK_Values/`
+
+## Building & Rebuilding from Source
+1. Copy `batch.config.example.json` and rename the copy to `batch.config.json`.
+2. Open `batch.config.json` and update the paths (`SKYRIM_DIR` and `SPRIGGIT`) to match your local setup (remember to use double backslashes `\\` in JSON).
+3. **To compile all `.psc` scripts** (and export `SIFB.esp` changes to `CK_Values/`):
+   * Double-click `compile_all.bat`.
+4. **To rebuild `SIFB.esp` from `CK_Values/`:**
+   * Double-click `rebuild_esp.bat` and choose `[T]` for a local test build or `[R]` to restore to your Skyrim `Data` folder.
+
+## License
+* The Papyrus source scripts (`SIFB_*.psc`), build scripts, and serialized plugin definitions in this repository are licensed under the **MIT License** (see `LICENSE`).
+* **Shelby Extender** is a separate dependency licensed under **GPL-3.0-or-later** and is not bundled in this repository.
