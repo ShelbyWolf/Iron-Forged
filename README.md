@@ -6,7 +6,7 @@ Open-source Papyrus scripts (`SIFB_*.psc`) and serialized plugin data (`CK_Value
 https://www.nexusmods.com/skyrimspecialedition/mods/170614
 > 
 ## Requirements
-To compile the Papyrus source scripts or run the mod in-game, you will need:
+To compile the Papyrus source scripts, you will need:
 * **Skyrim Special Edition / Anniversary Edition** + **Creation Kit** (`PapyrusCompiler.exe` and `TESV_Papyrus_Flags.flg`)
 * **SKSE64** script headers (`.psc`)
 * **Shelby Extender** (`DynamicBook.psc` script header — distributed separately under **GPL-3.0-or-later**)
