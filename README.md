@@ -9,7 +9,7 @@ https://www.nexusmods.com/skyrimspecialedition/mods/170614
 To compile the Papyrus source scripts, you will need:
 * **Skyrim Special Edition / Anniversary Edition** + **Creation Kit** (`PapyrusCompiler.exe` and `TESV_Papyrus_Flags.flg`)
 * **SKSE64** script headers (`.psc`)
-* **Shelby Extender** (`DynamicBook.psc` script header — distributed separately under **GPL-3.0-or-later**)
+* **[Shelby Extender](www.nexusmods.com/skyrimspecialedition/mods/180421)** (`DynamicBook.psc` script header — distributed separately under **GPL-3.0-or-later**)
 * **[Spriggit](https://github.com)** (`v0.41.0`) — only required if rebuilding `SIFB.esp` from `CK_Values/`
 
 ## Building & Rebuilding from Source
@@ -21,5 +21,5 @@ To compile the Papyrus source scripts, you will need:
    * Double-click `rebuild_esp.bat` and choose `[T]` for a local test build or `[R]` to restore to your Skyrim `Data` folder.
 
 ## License
-* The Papyrus source scripts (`SIFB_*.psc`), build scripts, and serialized plugin definitions in this repository are licensed under the **MIT License** (see `LICENSE`).
+* The Papyrus source scripts (`SIFB_*.psc`), build scripts, and serialized plugin definitions in this repository are licensed under the **GPL-3.0** (see `LICENSE`).
 * **Shelby Extender** is a separate dependency licensed under **GPL-3.0-or-later** and is not bundled in this repository.
