@@ -1,5 +1,5 @@
 *.psc linguist-language=Papyrus
-*.json linguist-vendored=json
+*config.json linguist-vendored=json
 
 CK_Values/** linguist-vendored
 *.bat linguist-vendored
