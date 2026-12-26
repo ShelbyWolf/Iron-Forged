@@ -3,7 +3,8 @@
 Open-source Papyrus scripts (`SIFB_*.psc`) and serialized plugin data (`CK_Values/`) for **Shelby's Iron-Forged Bodies** (Skyrim Special Edition / Anniversary Edition).
 
 > **⚠️ Development Branch / Backup Notice:**  
-> The Papyrus scripts (`SIFB_*.psc`) and serialized plugin records (`CK_Values/`) in this repository reflect **active work-in-progress development snapshots** used for version control and backups. They may contain unfinished features, experimental changes, or breaking edits that do not match the current stable release.  
+> The Papyrus scripts (`SIFB_*.psc`) and serialized plugin records (`CK_Values/`) in this repository reflect **active work-in-progress development snapshots** used for version control and backups. They may contain unfinished features, experimental changes, or breaking edits that do not match the current stable release.
+
 > **Looking to play the mod?** Download the packaged release (`.esp` and compiled `.pex` scripts) from the official **Nexus Mods** page.
 https://www.nexusmods.com/skyrimspecialedition/mods/170614
 
