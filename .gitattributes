@@ -1,5 +1,6 @@
 *.psc linguist-language=Papyrus
-*.json linguist-language=json
 *.yaml linguist-language=YAML
+*.yaml linguist-detectable=true
 
+*.json linguist-vendored
 *.bat linguist-vendored
