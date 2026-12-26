@@ -22,4 +22,4 @@ To compile the Papyrus source scripts, you will need:
 
 ## License
 * The Papyrus source scripts (`SIFB_*.psc`), build scripts, and serialized plugin definitions in this repository are licensed under the **GPL-3.0** (see `LICENSE`).
-* **Shelby Extender** is a separate dependency licensed under **GPL-3.0-or-later** and is not bundled in this repository.
+* **Shelby's Papyrus Extended** is a separate dependency licensed under **GPL-3.0-or-later** and is not bundled in this repository.
