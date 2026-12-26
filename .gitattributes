@@ -2,5 +2,6 @@
 *.yaml linguist-language=YAML
 *.yaml linguist-detectable=true
 *.bat linguist-language=BAT
+*.bat linguist-detectable=true
 
 *.json linguist-vendored
