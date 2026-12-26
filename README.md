@@ -12,7 +12,9 @@ https://www.nexusmods.com/skyrimspecialedition/mods/170614
 To compile the Papyrus source scripts, you will need:
 * **Skyrim Special Edition / Anniversary Edition** + **Creation Kit** (`PapyrusCompiler.exe` and `TESV_Papyrus_Flags.flg`)
 * **SKSE64** script headers (`.psc`)
-* **[Shelby's Papyrus Extended - (AE SE)](www.nexusmods.com/skyrimspecialedition/mods/180421)** (`DynamicBook.psc` script header — distributed separately under **GPL-3.0-or-later**)
+* **[Shelby's Papyrus Extended - (AE SE)](www.nexusmods.com/skyrimspecialedition/mods/180421)**
+* **[Dynamic Books](https://www.nexusmods.com/skyrimspecialedition/mods/117290)**
+* **[MCM HELPER SDK](https://www.nexusmods.com/skyrimspecialedition/mods/53000?tab=files)**
 * **[Spriggit](https://github.com/Mutagen-Modding/Spriggit)** (`v0.41.0`) — only required if rebuilding `SIFB.esp` from `CK_Values/`
 
 ## Building & Rebuilding from Source
