@@ -47,7 +47,7 @@ Event OnInit()
 	SleepSystem.StartSleepSystem()
 	
 	If CoreFunctions.IsModFirstTimeRunning()
-		CoreMorphs.RefreshMorphDataArrays(); IMPORTANT, If any of the Arrays of Morphs was changed in Creation Kit
+		CoreMorphs.RefreshMorphDataArrays(); IMPORTANT: Checks if the Morph list was edited in the Creation Kit and reorganizes the data arrays to prevent morph mismatches.
 		If !CoreFunctions.isPlayerBusy()
 			CoreMorphs.RefreshGeneralBodyMorphs(true, true)
 			CoreFunctions.NotifyScreen("Successfully Started!", True)
