@@ -7,6 +7,17 @@ if not exist "%~dp0batch.config.json" (
 )
 for /f "usebackq tokens=1,* delims==" %%A in (`powershell -NoProfile -Command "(Get-Content -Raw '%~dp0batch.config.json' | ConvertFrom-Json).PSObject.Properties | ForEach-Object { $_.Name + '=' + $_.Value }"`) do set "%%A=%%B"
 
+:: Fallback to "Scripts" if SCRIPTS_SUBFOLDER is not set in batch.config.json
+if "%SCRIPTS_SUBFOLDER%"=="" set "SCRIPTS_SUBFOLDER=Scripts"
+set "REPO_SRC=%~dp0%SCRIPTS_SUBFOLDER%"
+
+if not exist "%REPO_SRC%\" (
+    echo [ERROR] Scripts folder not found at "%REPO_SRC%"!
+    echo Check SCRIPTS_SUBFOLDER in batch.config.json.
+    pause
+    exit /b 1
+)
+
 set "DATA_SRC=%SKYRIM_DIR%\Data\Source\Scripts"
 set "LEGACY_SRC=%SKYRIM_DIR%\Data\Scripts\Source"
 set "DATA_PEX=%SKYRIM_DIR%\Data\Scripts"
@@ -35,10 +46,10 @@ if not "%~1"=="" (
 )
 
 :: Batch Mode (double-click compile_all.bat — compiles all scripts & exports ESP to CK_Values)
-xcopy /Y "%~dp0*.psc" "%DATA_SRC%\"
-if exist "%LEGACY_SRC%\" xcopy /Y "%~dp0*.psc" "%LEGACY_SRC%\"
+xcopy /Y "%REPO_SRC%\*.psc" "%DATA_SRC%\"
+if exist "%LEGACY_SRC%\" xcopy /Y "%REPO_SRC%\*.psc" "%LEGACY_SRC%\"
 set "FAILED=0"
-for %%f in ("%~dp0*.psc") do (
+for %%f in ("%REPO_SRC%\*.psc") do (
     "%COMPILER%" "%%f" -f="%FLAGS%" -i="%IMPORTS%" -o="%DATA_PEX%"
     if errorlevel 1 set "FAILED=1"
 )
