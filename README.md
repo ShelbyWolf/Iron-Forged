@@ -20,10 +20,10 @@ To compile the Papyrus source scripts, you will need:
 
 ## Building & Rebuilding from Source
 1. Copy `batch.config.example.json` and rename the copy to `batch.config.json`.
-2. Open `batch.config.json` and update the paths (`SKYRIM_DIR` and `SPRIGGIT`) to match your local setup (remember to use double backslashes `\\` in JSON).
-3. **To compile all `.psc` scripts** (and export `SIFB.esp` changes to `CK_Values/`):
+2. Open `batch.config.json` and update the paths (`SKYRIM_DIR`, `SPRIGGIT`. `SCRIPTS_DIR` keep it empty "" if the psc are in the root folder of the repo) to match your local setup (remember to use double backslashes `\\` in JSON).
+4. **To compile all `.psc` scripts** (and export `SIFB.esp` changes to `CK_Values/`):
    * Double-click `compile_all.bat`.
-4. **To rebuild `SIFB.esp` from `CK_Values/`:**
+5. **To rebuild `SIFB.esp` from `CK_Values/`:**
    * Double-click `rebuild_esp.bat` and choose `[T]` for a local test build or `[R]` to restore to your Skyrim `Data` folder.
 
 ## License
